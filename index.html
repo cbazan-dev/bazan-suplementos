@@ -1,0 +1,179 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bazán Suplementos</title></head><body><div id="bzm17" >
+  <div class="bzphone" lang="es" aria-label="Catálogo móvil de Bazán Suplementos">
+    <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+      <defs>
+        <symbol id="bz-heart" viewBox="0 0 24 24"><path d="M20.8 4.9a5.6 5.6 0 0 0-8 0l-.8.9-.9-.9a5.6 5.6 0 0 0-8 8L12 21l8.8-8.1a5.7 5.7 0 0 0 0-8Z"/></symbol>
+        <symbol id="bz-bag" viewBox="0 0 24 24"><path d="M4 7.5h16l1.2 12.3c.1 1.2-.6 1.8-1.7 1.8h-15c-1.1 0-1.9-.6-1.7-1.8Z"/><path d="M8 9V6.3a4 4 0 0 1 8 0V9M8 14q4 5.4 8 0"/></symbol>
+        <symbol id="bz-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+        <symbol id="bz-filter" viewBox="0 0 24 24"><path d="M3 6h4m5 0h9M3 17h10m5 0h3"/><circle cx="9.5" cy="6" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+        <symbol id="bz-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+        <symbol id="bz-x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+        <symbol id="bz-sort" viewBox="0 0 24 24"><path d="M7 20V4m-4 4 4-4 4 4m6-4v16m-4-4 4 4 4-4"/></symbol>
+        <symbol id="bz-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+        <symbol id="bz-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+        <symbol id="bz-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.8"/><circle cx="18" cy="6.2" r=".65" fill="currentColor"/></symbol>
+      </defs>
+    </svg>
+    <div class="bzhead">
+      <div class="bzbar">
+        <button class="bzlogo" data-act="home" aria-label="Bazán Suplementos, inicio"></button>
+        <button data-act="favs" class="bzico" aria-label="Favoritos"><svg><use href="#bz-heart"/></svg><i id="bznfav" hidden></i></button>
+        <button data-act="bag" class="bzico" aria-label="Mi bolsa"><svg><use href="#bz-bag"/></svg><i id="bzncart">0</i></button>
+      </div>
+      <div class="bzfield"><svg><use href="#bz-search"/></svg><input type="search" aria-label="Buscar producto o marca" placeholder="Buscar producto o marca" autocomplete="off"><button data-act="filter" aria-label="Filtrar productos"><svg><use href="#bz-filter"/></svg></button></div>
+    </div>
+    <div class="bzscroll"><div id="bzloading" role="status">Cargando catálogo…</div>
+      <div hidden class="bzfeature" aria-label="Producto destacado">
+        <svg class="bztracks" viewBox="0 0 400 242" preserveAspectRatio="none" aria-hidden="true">
+          <g fill="none" transform="rotate(-31 318 126)" stroke="#a8cffa" stroke-opacity=".36" stroke-width=".85">
+            <ellipse cx="318" cy="126" rx="270" ry="80"/><ellipse cx="318" cy="126" rx="287" ry="92"/><ellipse cx="318" cy="126" rx="306" ry="104"/><ellipse cx="318" cy="126" rx="324" ry="116" stroke-width="5" stroke-opacity=".19"/><ellipse cx="318" cy="126" rx="342" ry="128"/><ellipse cx="318" cy="126" rx="360" ry="140"/>
+            <path d="M112 215Q234 252 371 240M210 16Q296 3 393 13" stroke="#ff762b" stroke-width="5" stroke-opacity="1"/>
+          </g>
+        </svg>
+        <button id="bzpromopic" data-act="feature"><img alt=""></button>
+        <div class="bzpromo">
+          <div class="bzeyebrow"><i class="bzslashes"></i>Destacado</div>
+          <h1></h1><div id="bzpromotext"></div>
+          <button data-act="feature" class="bzmore">Ver producto <svg><use href="#bz-arrow"/></svg></button>
+        </div>
+        <div class="bzdots" aria-label="Destacados"></div>
+      </div>
+      <div hidden class="bzshop">
+        <div class="bzsection"><h2>Catálogo</h2><button data-act="sort"><svg><use href="#bz-sort"/></svg><span id="bzsort">Ordenar</span></button></div>
+        <div class="bzchips" aria-label="Categorías"></div>
+        <div id="bzstatus" aria-live="polite"></div>
+        <div class="bzgrid"></div>
+        <div class="bzfoot"><svg><use href="#bz-insta"/></svg>@bazansuplementos</div>
+      </div>
+    </div>
+    <div class="bzlayer" hidden><button data-act="close" class="bzshade" aria-label="Volver al catálogo"></button><section class="bzsheet" role="dialog" aria-modal="true" aria-label="Opciones del catálogo"><div class="bztop"><h2></h2><button data-act="close" aria-label="Cerrar"><svg><use href="#bz-x"/></svg></button></div><div class="bzbody"></div></section></div>
+    <div class="bztoast" hidden aria-live="polite"><span></span><button data-act="bag">Ver bolsa →</button></div>
+    <template id="bztile">
+      <article class="bztile">
+        <button class="bzitem" data-act="detail">
+          <span class="bzimg"><img alt=""><b></b></span>
+          <span class="bzbrand"></span><strong></strong><small></small>
+        </button>
+        <button class="bzlike" data-act="like"><svg><use href="#bz-heart"/></svg></button>
+        <div class="bzbuy"><div><span></span><del></del></div><button data-act="add"><svg><use href="#bz-plus"/></svg></button></div>
+      </article>
+    </template>
+  </div>
+</div>
+<style>
+@font-face{font-family:BzHead;src:url('assets/barlow.woff2') format('woff2');font-weight:900;font-style:italic}
+@font-face{font-family:BzSans;src:url('assets/montserrat.woff2') format('woff2');font-weight:100 900}
+#bzm17{padding:13px 0;display:grid;place-items:center;container-type:inline-size}
+#bzm17 .bzphone{--blue:#123a96;--paper:#fffbf3;--cream:#fff4df;--orange:#ff762b;--ink:#101f43;--sub:#5b6374;--rule:#e1e3e9;--round:17px;isolation:isolate;color-scheme:light;position:relative;display:flex;flex-direction:column;overflow:hidden;width:min(100%,410px);height:790px;background:var(--blue);border-radius:32px;box-shadow:0 0 0 3px #142139,0 7px 16px #12204223;color:var(--ink);font:500 13px/1.35 BzSans,Arial,sans-serif;container-type:inline-size}
+#bzm17 .bzphone *{box-sizing:border-box}
+#bzm17 [hidden]{display:none!important}
+#bzm17 :is(h1,h2,h3,p){padding:0;margin:0;color:inherit;letter-spacing:normal}
+#bzm17 :is(button,input,select){appearance:none;min-width:0;border:0;margin:0;background:none;color:inherit;font:inherit;padding:0;box-shadow:none;letter-spacing:inherit}
+#bzm17 button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#bzm17 button:active{opacity:.77}
+#bzm17 svg:not(.bztracks){height:22px;width:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+#bzm17 .bzhead{padding:0 4.6cqw 10px;background:linear-gradient(110deg,#10368c,var(--blue) 65%);color:var(--cream);flex-shrink:0;z-index:1}
+#bzm17 .bzbar{height:65px;display:flex;align-items:center;gap:4px}
+#bzm17 .bzlogo{background:var(--cream);mask:url('assets/0.webp') no-repeat center/134px auto;width:110px;height:55px;margin-right:auto}
+#bzm17 .bzico{width:42px;height:46px;position:relative}
+#bzm17 .bzico svg{width:25px;height:25px;stroke-width:1.8}
+#bzm17 .bzico i{position:absolute;right:-3px;top:2px;border-radius:16px;min-width:18px;padding:0 4px;height:18px;background:var(--orange);color:#101e40;font:800 11px/18px BzSans;box-shadow:0 0 0 2px var(--blue)}
+#bzm17 .bzfield{height:44px;display:flex;align-items:center;gap:10px;padding:0 4px 0 15px;border-radius:13px;background:#fff;color:var(--blue)}
+#bzm17 .bzfield input{flex:1;color:var(--ink);font-size:14px;height:40px}
+#bzm17 .bzfield input::placeholder{color:#616c80;opacity:1}
+#bzm17 .bzfield button{position:relative;width:46px;height:44px}
+#bzm17 .bzfield button:before{content:'';position:absolute;left:0;height:22px;border-left:1px solid #d7dbe4}
+#bzm17 .bzfield button.on:after{position:absolute;content:'';width:8px;height:8px;border-radius:50%;background:var(--orange);right:5px;top:7px}
+#bzm17 .bzscroll{flex:1;overflow:auto;scrollbar-width:none;overscroll-behavior:contain;background:var(--paper)}
+#bzm17 .bzfeature{position:relative;height:60cqw;color:var(--cream);overflow:hidden;background:linear-gradient(to bottom,var(--blue),transparent 30%),radial-gradient(ellipse at 81% 30%,#245dda 0%,#1444ab 38%,#103892 67%,#0a286e);touch-action:pan-y}
+#bzm17 .bzfeature:after{content:'';position:absolute;bottom:-1px;background:var(--paper);inset-inline:0;height:15px;border-radius:25px 25px 0 0}
+#bzm17 .bztracks{position:absolute;width:100%;height:100%;inset:0}
+#bzm17 .bzpromo{position:absolute;top:4.6cqw;left:5.8cqw;pointer-events:none}
+#bzm17 .bzeyebrow{display:flex;gap:9px;align-items:center;text-transform:uppercase;font-size:10px;letter-spacing:1.7px;font-weight:800}
+#bzm17 .bzslashes{width:21px;height:10px;transform:skew(-19deg);background:repeating-linear-gradient(90deg,var(--orange) 0 5px,transparent 5px 8px)}
+#bzm17 .bzpromo h1{font:italic 900 11.8cqw/.9 BzHead,Impact,sans-serif;letter-spacing:-.02em;margin:1.6cqw 0 1.9cqw -0.6cqw;text-transform:uppercase}
+#bzm17 .bzpromo h1 span{display:block}
+#bzm17 #bzpromotext{font-size:clamp(11px,3.25cqw,14px);font-weight:600}
+#bzm17 #bzpromotext strong{font-weight:850}
+#bzm17 .bzmore{background:var(--cream);color:var(--blue);border-radius:26px;gap:10px;font-weight:800;font-size:clamp(11px,3.05cqw,13px);height:9.4cqw;padding:0 4cqw;pointer-events:auto;margin-top:3.3cqw}
+#bzm17 .bzmore svg{width:18px;stroke-width:2.6}
+#bzm17 #bzpromopic{position:absolute;right:0;top:-1.5%;height:90%;width:52%}
+#bzm17 #bzpromopic img{width:103%;max-width:none;height:103%;object-fit:contain;transform:rotate(10deg);filter:drop-shadow(2px 14px 9px #02133579)}
+#bzm17 .bzdots{position:absolute;display:flex;bottom:10px;left:50%;transform:translateX(-50%);align-items:center}
+#bzm17 .bzdots button{width:20px;height:30px}
+#bzm17 .bzdots button:before{content:'';height:5px;width:5px;background:#b5c8ee;border-radius:6px}
+#bzm17 .bzdots button[aria-pressed=true]{width:27px}
+#bzm17 .bzdots button[aria-pressed=true]:before{width:22px;background:var(--orange)}
+#bzm17 .bzshop{padding:0 4.4cqw 12px;background:var(--paper)}
+#bzm17 :is(.bzsection,.bzbuy,.bztop,.bzrow,.bzsum){display:flex;align-items:center;justify-content:space-between}
+#bzm17 h2{font:italic 900 31px/1.05 BzHead,Impact,sans-serif;text-transform:uppercase;color:var(--blue)}
+#bzm17 .bzsection{height:40px}
+#bzm17 .bzsection button{font-size:12px;font-weight:650;gap:5px;color:var(--blue);height:44px}
+#bzm17 .bzsection svg{width:17px}
+#bzm17 .bzchips{display:flex;gap:7px;overflow:auto;scrollbar-width:none;margin:7px -4.4cqw 13px;padding:0 4.4cqw}
+#bzm17 .bzchips button,#bzm17 .bzchoice{flex:none;height:34px;padding:0 13px;border-radius:21px;border:1px solid #d7dce6;font-size:12px;white-space:nowrap;font-weight:650;background:#fff;color:#293954}
+#bzm17 .bzchips button[aria-pressed=true],#bzm17 .bzchoice[aria-pressed=true]{background:var(--blue);border-color:var(--blue);font-weight:750;color:#fff}
+#bzm17 .bzgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#bzm17 .bztile{position:relative;background:white;border:1px solid #eceae6;box-shadow:0 3px 9px #18294d08;border-radius:var(--round);overflow:hidden;display:flex;flex-direction:column}
+#bzm17 .bzitem{display:block;flex:1;width:100%;text-align:left;padding:0 12px}
+#bzm17 .bzimg{position:relative;display:flex;align-items:center;justify-content:center;height:36cqw;background:radial-gradient(ellipse at 50% 86%,#eef0f4,transparent 59%),linear-gradient(175deg,#fafafb,#f5f6f9);margin:0 -12px 11px}
+#bzm17 .bzimg img{object-fit:contain;width:95%;height:95%;filter:drop-shadow(0 6px 4px #162a501c)}
+#bzm17 .bzimg b{position:absolute;top:10px;left:8px;font-size:11px;background:var(--orange);color:#151d37;border-radius:6px;padding:3px 6px;font-weight:850}
+#bzm17 .bzlike{position:absolute;top:0;right:0;width:39px;height:39px;color:#374766}
+#bzm17 .bzlike svg{width:19px;filter:drop-shadow(0 0 2px #fff)}
+#bzm17 .bzlike[aria-pressed=true] svg{fill:var(--blue);color:var(--blue)}
+#bzm17 :is(.bzitem strong,.bzitem small,.bzbrand,.bzitem span:not(.bzimg)){display:block}
+#bzm17 .bzbrand{font:750 10px/1.3 BzSans;letter-spacing:.75px;color:var(--blue);text-transform:uppercase}
+#bzm17 .bzitem strong{margin:3px 0;font-size:clamp(13px,3.6cqw,15px);font-weight:780;letter-spacing:-.035em;line-height:1.22}
+#bzm17 .bzitem small{font-size:11.5px;color:var(--sub)}
+#bzm17 .bzbuy{padding:7px 10px 10px 12px;gap:3px;align-items:center}
+#bzm17 .bzbuy div{display:flex;flex-wrap:wrap;gap:1px 5px;align-items:baseline}
+#bzm17 .bzbuy span,#bzm17 .bzprice{font-weight:850;color:var(--blue);letter-spacing:-.5px;font-size:clamp(16px,4.75cqw,20px)}
+#bzm17 del{font-size:11px;color:#767b87;font-weight:550}
+#bzm17 .bzbuy button{color:#fff;background:var(--blue);width:35px;height:35px;flex-shrink:0;border-radius:50%}
+#bzm17 .bzbuy svg{width:19px;stroke-width:2.4}
+#bzm17 .bzfoot{display:flex;gap:7px;align-items:center;justify-content:center;padding:22px 0 10px;color:var(--blue);font-size:12px}
+#bzm17 .bzfoot svg{width:17px}
+#bzm17 .bzlayer,#bzm17 .bzshade{position:absolute;inset:0;z-index:4}
+#bzm17 .bzshade{height:100%;width:100%;background:#05163282}
+#bzm17 .bzsheet{position:absolute;bottom:0;inset-inline:0;z-index:5;background:#fff;border-radius:26px 26px 0 0;max-height:95%;overflow:auto;scrollbar-width:none}
+#bzm17 .bztop{padding:14px 16px 10px 22px;position:sticky;top:0;background:#fff;z-index:1}
+#bzm17 .bztop h2{font-size:26px}
+#bzm17 .bztop button{width:42px;height:42px}
+#bzm17 .bzbody{padding:0 22px 26px}
+#bzm17 .bzbody p{color:var(--sub);font-size:13px;line-height:1.6;margin:8px 0 16px}
+#bzm17 .bzlarge{background:linear-gradient(150deg,#f7f8fc,#eff1f6);border-radius:var(--round);height:58cqw;display:grid;place-items:center;margin-bottom:16px}
+#bzm17 .bzlarge img{height:50cqw;max-width:85%;object-fit:contain;filter:drop-shadow(0 7px 5px #18234a22)}
+#bzm17 .bzbody h3{font-size:20px;font-weight:780;letter-spacing:-.6px;margin:5px 0}
+#bzm17 .bzaction{background:var(--blue);color:#fff;min-height:49px;width:100%;font-size:14px;font-weight:750;border-radius:14px;gap:10px;padding:8px 12px}
+#bzm17 .bzrow{gap:9px;padding:12px 0;border-bottom:1px solid var(--rule)}
+#bzm17 .bzrow img{width:49px;height:62px;object-fit:contain}
+#bzm17 .bzrow div{flex:1;font-size:12px}
+#bzm17 .bzrow small{display:block;color:var(--sub);margin-top:4px;font-size:11px}
+#bzm17 .bzquantity{display:flex;align-items:center;gap:2px;font-weight:700}
+#bzm17 .bzquantity button{width:33px;height:36px;color:var(--blue)}
+#bzm17 .bzquantity svg{width:15px}
+#bzm17 .bzsum{margin:22px 0 8px;font-weight:750;font-size:16px}
+#bzm17 .bzoptions{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 23px}
+#bzm17 .bztext{padding:14px;background:#eef3ff;color:#193263;border-radius:15px;line-height:1.65;white-space:pre-wrap;user-select:text}
+#bzm17 .bztoast{position:absolute;bottom:18px;inset-inline:15px;padding:3px 13px 3px 16px;display:flex;align-items:center;justify-content:space-between;background:#0a255e;color:white;z-index:3;border-radius:15px;box-shadow:0 2px 18px #04153e30;font-size:12px;font-weight:650}
+#bzm17 .bztoast button{min-height:46px;font-weight:750;color:#ffb581}
+#bzm17 #bzstatus:not(:empty){margin:7px 0 15px;display:flex;align-items:center;justify-content:space-between;font-size:12px;gap:5px}
+#bzm17 #bzstatus button{font-weight:750;color:var(--blue);flex-shrink:0;min-height:34px}
+@container(max-width:375px){#bzm17 .bzphone{border-radius:19px;height:737px;box-shadow:none}#bzm17 .bzgrid{gap:8px}#bzm17 .bzitem{padding-inline:9px}#bzm17 .bzimg{margin-inline:-9px}#bzm17 .bzbuy{padding-inline:9px}#bzm17 .bzpromo{top:3cqw}#bzm17 .bzmore{margin-top:2.7cqw}#bzm17 .bzchips button{padding:0 11px}#bzm17 .bzrow img{width:35px}}
+
+body{margin:0;background:#eef0f6}
+#bzm17{padding:0}
+#bzm17 .bzphone{height:100dvh;width:min(100%,460px);border-radius:0;box-shadow:none}
+#bzloading{text-align:center;padding:42px 20px;color:var(--blue)}
+#bzm17 .bzimg img{max-width:100%}
+#bzm17 .bzitem strong{overflow-wrap:anywhere}
+#bzm17 .bzitem{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
+#bzm17 .bzimg{flex-shrink:0}
+#bzm17 .bzbody select{width:100%;padding:12px;border:1px solid var(--rule);border-radius:10px;appearance:auto;margin-bottom:16px}
+#bzm17 .bzbody label{display:block;font-weight:700;margin-bottom:6px}
+#bzm17 .bzbody .bzaction{margin-top:10px}
+#bzm17 .bzlogo{mask-size:134px auto}
+#bzm17 .bzimg b{max-width:44px}
+</style>
+<script type="module" src="./tienda.js"></script></body></html>
